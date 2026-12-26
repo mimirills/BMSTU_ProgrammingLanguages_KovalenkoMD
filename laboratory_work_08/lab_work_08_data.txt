@@ -1,0 +1,6 @@
+Compaq;10.3
+IBM;8.9
+Packard Bell NEC;6.2
+Apple;5.2
+HP;4.4
+Другие;65.0
